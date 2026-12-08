@@ -29,6 +29,8 @@ export function isAuthorized({
   request: NextRequest;
 }): boolean | NextResponse {
   if (request.nextUrl.pathname === "/login") return true;
+  // Only the isolated, bundled-fixture route is public. It grants no session or API access.
+  if (request.nextUrl.pathname === "/demo") return true;
   if (auth?.user) return true;
 
   const signInUrl = request.nextUrl.clone();

@@ -1,5 +1,7 @@
 # Kargo Hiring Dashboard
 
+**Reviewer demo:** [Try fictional candidates without signing in](https://kargo-hiring-dashboard-ochre.vercel.app/demo). Explore redaction, role scores, evidence, sample briefs and editable email drafts. Sending is simulated and real candidate records remain private. [Demo boundaries](docs/PUBLIC-DEMO.md).
+
 An internal hiring dashboard for Kargo (fictional Series A logistics SaaS). Upload a candidate CV, and
 the system extracts text, strips PII before any AI call, scores the candidate against **both** the
 Product Manager and Senior Product Manager rubrics, ranks candidates, and drafts an interview brief and
